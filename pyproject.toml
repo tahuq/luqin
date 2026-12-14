@@ -1,0 +1,4 @@
+[project]
+name = "luqin"
+version = "0.1.0"
+description = "Iso codes checks for monetary amounts (python, single file, no dependencies)"
